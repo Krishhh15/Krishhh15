@@ -8,7 +8,6 @@
   # Certificate
   1.UI/UX By Tutedude                                                                                                                                                 
   2.Getting Started with Artificial Intelligence by IBM
-
   3.App Development with flutter
 
 
